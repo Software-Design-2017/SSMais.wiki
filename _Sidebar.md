@@ -5,6 +5,12 @@
  * [:page_facing_up: Especificação][Especificação]
  * [:clipboard: Diagrama de Classes][Diagrama de Classes]
 
+
+## **:paperclip: Arquitetura**
+ * [Estilo e Padrões Arquiteturais][Estilo e Padrões Arquiteturais]
+ * [Diagrama de Classes][Diagrama de Classes]
+ * [Diagrama de Pacotes][Diagrama de Pacotes]
+ * [Diagrama de Sequência][Diagrama de Sequência]
 ---
 
 [Documento de Visão Framework]:https://github.com/Software-Design-2017/SSMais/wiki/Documento-de-Vis%C3%A3o-Framework
@@ -12,3 +18,8 @@
 [Especificação]:https://github.com/Software-Design-2017/SSMais/wiki/Especifica%C3%A7%C3%A3o
 
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
+
+[Estilo e Padrões Arquiteturais]:
+[Diagrama de Classes]:
+[Diagrama de Pacotes]:
+[Diagrama de Sequência]:
