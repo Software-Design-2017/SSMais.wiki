@@ -19,7 +19,7 @@
 
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
 
-[Estilo e Padrões Arquiteturais]:
-[Diagrama de Classes]:
-[Diagrama de Pacotes]:
-[Diagrama de Sequência]:
+[Estilo e Padrões Arquiteturais]:https://
+[Diagrama de Classes]:https://
+[Diagrama de Pacotes]:https://
+[Diagrama de Sequência]:https://
