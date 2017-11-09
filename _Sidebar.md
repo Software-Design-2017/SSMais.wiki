@@ -6,3 +6,9 @@
  * [:clipboard: Diagrama de Classes][Diagrama de Classes]
 
 ---
+
+[Documento de Visão Framework]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o-Framework
+
+[Especificação]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Especifica%C3%A7%C3%A3o
+
+[Diagrama de Classes]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Diagrama-de-Classes
