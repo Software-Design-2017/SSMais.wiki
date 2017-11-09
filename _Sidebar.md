@@ -7,7 +7,7 @@
 
 ---
 
-[Documento de Visão Framework]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o-Framework
+[Documento de Visão Framework]:https://github.com/Software-Design-2017/SSMais/wiki/Documento-de-Vis%C3%A3o-Framework
 
 [Especificação]:https://github.com/Software-Design-2017/SSMais/wiki/Especifica%C3%A7%C3%A3o
 
