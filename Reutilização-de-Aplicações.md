@@ -138,4 +138,4 @@ pip uninstall aplicacao
 ```
 
 ## 4. Referências
-> <p align="justify">Django. Tutorial avançado: Como escrever aplicações reutilizáveis. Disponível em: <https://docs.djangoproject.com/pt-br/1.11/intro/reusable-apps/> Acesso em: 30 de outrubro de 2017</p>
+> <p align="justify">Django. Tutorial avançado: Como escrever aplicações reutilizáveis. Disponível em: < https://docs.djangoproject.com/pt-br/1.11/intro/reusable-apps/ > Acesso em: 30 de outrubro de 2017</p>
