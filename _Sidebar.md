@@ -4,7 +4,7 @@
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
  * [:page_facing_up: Especificação][Especificação]
  * [:clipboard: Diagrama de Classes][Diagrama de Classes]
-
+ * [:page_facing_up: Reutilização de Aplicação][Reutilização de Aplicação]
 
 ## **:paperclip: Arquitetura**
  * [Estilo e Padrões Arquiteturais][Estilo e Padrões Arquiteturais]
@@ -18,6 +18,7 @@
 [Especificação]:https://github.com/Software-Design-2017/SSMais/wiki/Especifica%C3%A7%C3%A3o
 
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
+[Reutilização de Aplicação]:https://github.com/Software-Design-2017/SSMais/wiki/Reutiliza%C3%A7%C3%A3o-de-Aplica%C3%A7%C3%A3o
 
 [Estilo e Padrões Arquiteturais]:https://
 [Diagrama de Classes]:https://
