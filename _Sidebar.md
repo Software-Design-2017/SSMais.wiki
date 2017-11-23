@@ -3,14 +3,13 @@
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
  * [:page_facing_up: Especificação][Especificação]
- * [:clipboard: Diagrama de Classes][Diagrama de Classes]
  * [:page_facing_up: Reutilização de Aplicação][Reutilização de Aplicação]
 
 ## **:paperclip: Arquitetura**
- * [Estilo e Padrões Arquiteturais][Estilo e Padrões Arquiteturais]
- * [Diagrama de Classes][Diagrama de Classes]
- * [Diagrama de Pacotes][Diagrama de Pacotes]
- * [Diagrama de Sequência][Diagrama de Sequência]
+ * [:clipboard: Estilo e Padrões Arquiteturais][Estilo e Padrões Arquiteturais]
+ * [:clipboard: Diagrama de Classes][Diagrama de Classes]
+ * [:clipboard: Diagrama de Pacotes][Diagrama de Pacotes]
+ * [:clipboard: Diagrama de Sequência][Diagrama de Sequência]
 ---
 
 [Documento de Visão Framework]:https://github.com/Software-Design-2017/SSMais/wiki/Documento-de-Vis%C3%A3o-Framework
@@ -23,4 +22,4 @@
 [Estilo e Padrões Arquiteturais]:https://
 [Diagrama de Classes]:https://
 [Diagrama de Pacotes]:https://
-[Diagrama de Sequência]:https://
+[Diagrama de Sequência]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Sequência
