@@ -10,6 +10,16 @@
  * [:clipboard: Diagrama de Classes][Diagrama de Classes]
  * [:clipboard: Diagrama de Pacotes][Diagrama de Pacotes]
  * [:clipboard: Diagrama de Sequência][Diagrama de Sequência]
+
+## **:arrows_clockwise: Iterações**
+
+#### **:white_check_mark: Iteração 1** 
+  * [:pencil2: Planejamento](https://)
+  * [:pushpin: Resultados](https://)
+
+#### **:white_check_mark: Iteração 2** 
+  * [:pencil2: Planejamento](https://)
+  * [:pushpin: Resultados](https://)
 ---
 
 [Documento de Visão Framework]:https://github.com/Software-Design-2017/SSMais/wiki/Documento-de-Vis%C3%A3o-Framework
