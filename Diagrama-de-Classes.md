@@ -36,4 +36,4 @@
 
 
 ## Referências
-> http://www.dca.fee.unicamp.br/projects/sapiens/Reports/ExplorAnot2/componentFramework.htm
+> <p align="justify">UniCamp. Framework Baseado em Componentes. Disponível em:< http://www.dca.fee.unicamp.br/projects/sapiens/Reports/ExplorAnot2/componentFramework.htm > Acesso em: 29 de Outubro de 2017</p>
