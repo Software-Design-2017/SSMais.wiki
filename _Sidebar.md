@@ -3,7 +3,7 @@
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
  * [:page_facing_up: Especificação][Especificação]
- * [:page_facing_up: Reutilização de Aplicação][Reutilização de Aplicação]
+ * [:page_facing_up: Reutilização de Aplicações][Reutilização de Aplicações]
 
 ## **:paperclip: Arquitetura**
  * [:clipboard: Estilo e Padrões Arquiteturais][Estilo e Padrões Arquiteturais]
@@ -17,7 +17,7 @@
 [Especificação]:https://github.com/Software-Design-2017/SSMais/wiki/Especifica%C3%A7%C3%A3o
 
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
-[Reutilização de Aplicação]:https://github.com/Software-Design-2017/SSMais/wiki/Reutiliza%C3%A7%C3%A3o-de-Aplica%C3%A7%C3%A3o
+[Reutilização de Aplicações]:https://github.com/Software-Design-2017/SSMais/wiki/Reutiliza%C3%A7%C3%A3o-de-Aplica%C3%A7%C3%B5es
 
 [Estilo e Padrões Arquiteturais]:https://github.com/Software-Design-2017/SSMais/wiki/Estilo-e-Padr%C3%B5es-Arquiteturais
 [Diagrama de Classes]:https://
