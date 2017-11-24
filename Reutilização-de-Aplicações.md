@@ -6,7 +6,7 @@
 | 23/11/2017 | 2.0 | Empacotamento | Ronyell Henrique |
 
 ## 1. Introdução
-<p align="justify"> O objetivo da reutilização de código é evitar o trabalho repetitivo com o intuito de maximizar a produtividade. Portanto, a reutilização visa reaproveitar código já existente diminuindo o desperdício de tempo.</p>
+<p align="justify"> O objetivo da reutilização de código é evitar o trabalho repetitivo com o intuito de maximizar a produtividade. Portanto, a reutilização visa reaproveitar código já existente diminuindo o desperdício de tempo. No Django o empacotamento é feito usando o processo descrito abaixo.</p>
 
 ## 2. Arquivos
 <p align="justify">No Django o empacotamento de aplicações reutilizaveis envolve alguns arquivos de configuração que são obrigatórios:</p>
