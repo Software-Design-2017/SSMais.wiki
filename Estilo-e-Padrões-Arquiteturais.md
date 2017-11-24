@@ -20,7 +20,7 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 
 > <p align="justify">Um estilo arquitetural, muitas vezes chamado como padrão arquitetural, é um conjunto de princípios, padrões de alta granularidade que provê um <i>framework</i> abstrato para uma família de sistemas. Um estilo arquitetural melhora uma estrutura particionando e especificando a mesma, e também consegue tornar essa estrutura mais reutilizável provendo soluções para frequentes problemas recorrentes. Um estilo de arquitetura e/ou padrões são um conjunto de princípios que formam uma aplicação.</p>
 
-<p align="justify">Logo, ao se implementar um sistema, sempre vinham acontecendo alguns mesmos tipos de problemas, e então foram sendo desenvolvidas soluções para esses problemas surgindo assim os estilos arquiteturais.</p>
+<p align="justify">Logo, ao se implementar um sistema, sempre vinha acontecendo alguns tipos de problemas semelhantes, e então foram sendo desenvolvidas soluções para esses problemas, surgindo assim os estilos arquiteturais.</p>
 
 <p align="justify">Por fim, pode-se dizer que um estilo arquitetural é um conceito organizacional, central de um sistema que definem meios de selecionar e apresentar blocos de construção de arquitetura. Enquanto um padrão arquitetural descreve uma solução granular a nível de sub-sistemas ou módulos e seus relacionamentos.</p>
 
@@ -44,9 +44,9 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 
 # Estilo Arquitetural
 
-<p align="justify">O estilo N-Camadas é utilizado para projetas interfaces de subsistemas, organizadas em um conjunto de camadas onde cada uma dessas camadas fornecem um conjunto de serviços.</p>
+<p align="justify">O estilo N-Camadas é utilizado para projetar interfaces de subsistemas, organizadas em um conjunto de camadas onde cada uma dessas camadas fornecem um conjunto de serviços.</p>
 
-<p align="justify">Esse estilo apoia o desenvolvimento de sistemas incrementais em diferentes camadas, onde quando uma camada é alterada apenas a camada adjacente sofre impacto. Com isso é conseguido criar um sistema dividindo as complexidades em níveis (camadas), mais tratáveis e com preocupaçẽos específicas.</p>
+<p align="justify">Esse estilo apoia o desenvolvimento de sistemas incrementais em diferentes camadas, onde quando uma camada é alterada apenas a camada adjacente sofre impacto. Com isso é possível criar um sistema dividindo as complexidades em níveis (camadas), mais tratáveis e com preocupações específicas.</p>
 
 <p align="justify">O <i>framework</i> será desenvolvido com o auxilio do estilo arquitetural N-camadas, através de uma adaptação do padrão arquitetural MVC.</p>
 
@@ -62,7 +62,7 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 * Observer
 * Facade
 
-<p align="justify">O padrão arquitetural MVC evidência muito a utilização destes dois padrões de projeto. Estes padrões são implementados por uma ordem entre as camadas do padrão arquitetural. O padrão <i>Observer</i> é utilizado quando as camadas inferiores como a <i>Controller</i> necessitam se comunicar com a <i>View</i>, pois é necessário que as camadas inferiores fiquem observado o comportamento das cadamas superiores e reajam quando necessário. Um exemplo da aplicação de um <i>Observer</i> é o simples fato de quando a <i>Controller</i> fica observando mudanças que acotecem em uma mapa de uma página e precisa reagir as mudanças solicitadas.</p>
+<p align="justify">O padrão arquitetural MVC evidência muito a utilização destes dois padrões de projeto. Estes padrões são implementados por uma ordem entre as camadas do padrão arquitetural. O padrão <i>Observer</i> é utilizado quando as camadas inferiores como a <i>Controller</i> necessitam se comunicar com a <i>View</i>, pois é necessário que as camadas inferiores fiquem observando o comportamento das camadas superiores e reajam quando necessário. Um exemplo da aplicação de um <i>Observer</i> é o simples fato de quando a <i>Controller</i> fica observando mudanças que acontecem em uma mapa de uma página e precisa reagir as mudanças solicitadas.</p>
 
 ![](https://uploaddeimagens.com.br/imagens/mvc-png--2)
 ![](https://uploaddeimagens.com.br/imagens/mvc-png--2)
