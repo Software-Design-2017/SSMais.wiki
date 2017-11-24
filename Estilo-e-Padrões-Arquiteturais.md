@@ -32,7 +32,7 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 
 <p align="justify">Entretanto, o MVC é implementado no Django através de um outro padrão de projetos, o MTV. Esse padrão é baseado em três componentes: Model, template e view.</p>
 
-<p align="justify">A arquitetura do Django, de acordo com o DjangoBook, é uma framework que segue o MVC da sua própria maneira, como MTV.</p>
+<p align="justify">A arquitetura do Django, de acordo com o DjangoBook, é um framework que segue o MVC da sua própria maneira, como MTV.</p>
 
 # Estilo Arquitetural
 
