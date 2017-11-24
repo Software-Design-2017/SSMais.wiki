@@ -1,14 +1,11 @@
-Gerenciamento do Projeto
-===
-
 **Histórico de Revisão**
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 24/11/2017 | 1.0 | Abertura do Documento | João Paulo e Allan |
-| 24/11/2017 | 2.0 | Clico de Vida do Projeto | João Paulo  |
+| 24/11/2017 | 1.0 | Abertura do Documento | João Paulo e Allan Nobre |
+| 24/11/2017 | 2.0 | Clico de Vida do Projeto | João Paulo e Allan Nobre |
 | 24/11/2017 | 3.0 | Monitoramento e Controle | João Paulo |
-|  |  |  |  |
+| 24/11/2017 | 4.0 | Baselines | Allan Nobre |
 
 
 
@@ -66,16 +63,23 @@ Gerenciamento do Projeto
 
 <p align = "justify">Uma equipe Kanban concentra-se apenas no trabalho ativamente em andamento. Depois que a equipe conclui um item de trabalho, retira-se o próximo item de trabalho do topo da lista de pendências. O proprietário do produto é livre para priorizar o trabalho na lista de pendências sem interromper a equipe, porque qualquer alteração fora dos itens de trabalho atuais não impactam a equipe. Contanto que o proprietário do produto mantenha os itens de trabalho mais importantes no topo da lista de pendências, a equipe de desenvolvimento tem certeza de que está retornando o valor máximo para o negócio. Portanto, não há necessidade de iterações de extensão fixa que você encontra no scrum. </p>
 
-<p align = "justify"> </p>
+<p align = "justify">A escolha do KanBan pela equipe se deu, principalmente, pela versatilidade dessa metodologia, que permite com que todos os membros visualizem o fluxo de produção rapidamente e identifiquem suas obrigações. Contudo, a utilização do KanBan como metodologia principal requer maturidade da equipe, tanto em questão de auto gerenciamento quanto em trabalhar de forma integrada. Como o time desse projeto vêm trabalhando juntos durante longas datas, e já que o tempo de desenvolvimento desse projeto é bastante limitado, o KanBan se mostrou uma ótima ferramenta para o desenvolvimento desse Framework. </p>
 
 
 ## 3. Baselines
   ### 3.1. Escopo
 
-<p align = "justify">Para melhor entendimento do escopo do projeto, veja o documento de espeficação do framework planejado pela equipe.Este documento pode ser acessado  <a href="https://github.com/Software-Design-2017/SSMais/wiki/Especifica%C3%A7%C3%A3o">aqui</a> .</p>
+<p align = "justify">Para melhor entendimento do escopo do projeto, veja o documento de espeficação do framework planejado pela equipe.Este documento pode ser acessado <a href="https://github.com/Software-Design-2017/SSMais/wiki/Especifica%C3%A7%C3%A3o">aqui</a>.</p>
 
-  ### 3.1. Cronograma
+  ### 3.2. Cronograma
 <p align = "justify">O Cronograma do projeto foi limitado pelo tempo de início e entrega do Trabalho 2 da Disciplina de Desenho de Software. De modo que foi divido da seguinte forma: </p>
+
+* **27/10 - 08/11:** Preparação e absorção de conteúdos sobre Framework e soluções reutilizáveis;
+* **09/11 - 18/11:** Iteração 1;
+* **19/11 - 26/11:** Iteração 2;
+* **27/11 - 29/11:** Entrega Final;
+
+<p align = "justify">Para acessar as atividades decada fase a partir da iterações, basta acessar o KanBan da equipe clicando <a href="https://github.com/Software-Design-2017/SSMais/milestones#boards?repos=110127632">aqui</a>. As iterações estão mapeadas no Git como milestones, e as atividades como issues. </p>
 
 ## 4. Monitoramento E Controle
 
