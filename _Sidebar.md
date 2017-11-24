@@ -1,5 +1,8 @@
 <h1 align="center">:electric_plug: Entrega 2: Framework+</h1>
 
+## **:paperclip: Projeto**
+ * [:page_facing_up: Plano de Gerenciamento do Projeto][Plano de Gerenciamento do Projeto]
+
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
  * [:page_facing_up: Especificação][Especificação]
@@ -21,6 +24,8 @@
   * [:pencil2: Planejamento](https://)
   * [:pushpin: Resultados](https://)
 ---
+
+[Plano de Gerenciamento do Projeto]:https://github.com/Software-Design-2017/SSMais/wiki/Plano-de-Gerenciamento-do-Projeto
 
 [Documento de Visão Framework]:https://github.com/Software-Design-2017/SSMais/wiki/Documento-de-Vis%C3%A3o-Framework
 
