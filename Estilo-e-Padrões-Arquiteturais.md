@@ -16,6 +16,17 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 
 <p align="justify">Por fim, pode-se dizer que um estilo arquitetural é um conceito organizacional, central de um sistema que definem meios de selecionar e apresentar blocos de construção de arquitetura. Enquanto um padrão arquitetural descreve uma solução granular a nível de sub-sistemas ou módulos e seus relacionamentos.</p>
 
+<p align="justify">São exemplos de estilos arquiteturais:</p>
+
+* Stand-alone
+* Cliente-servidor
+* N-Camadas
+* Pipe and filters, entre outros.
+
+<p align="justify">São exemplos de padrões arquiteturais:</p>
+
+* MVC
+
 # Estilo Arquitetural
 
 <p align="justify"></p>
