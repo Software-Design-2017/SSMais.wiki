@@ -39,5 +39,5 @@
 
 [Estilo e Padrões Arquiteturais]:https://github.com/Software-Design-2017/SSMais/wiki/Estilo-e-Padr%C3%B5es-Arquiteturais
 [Diagrama de Classes]:https://
-[Diagrama de Pacotes]:https://
+[Diagrama de Pacotes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Pacotes
 [Diagrama de Sequência]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Sequência
