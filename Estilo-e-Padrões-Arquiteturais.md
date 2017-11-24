@@ -62,7 +62,9 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 * Observer
 * Facade
 
-<p align="justify">O padrão arquitetural MVC evidência muito a utilização destes dois padrões de projeto. Estes padrões são implementados por uma ordem entre as camadas do padrão arquitetural. O padrão <i>Observer</i> é utilizado quando as camadas inferiores como a <i>Controller</i> necessitam se comunicar com a <i>View</i>, pois é necessário que as camadas inferiores fiquem observando o comportamento das camadas superiores e reajam quando necessário. Um exemplo da aplicação de um <i>Observer</i> é o simples fato de quando a <i>Controller</i> fica observando mudanças que acontecem em uma mapa de uma página e precisa reagir as mudanças solicitadas.</p>
+<p align="justify">O padrão arquitetural MVC evidência muito a utilização destes dois padrões de projeto. Estes padrões são implementados por uma ordem entre as camadas do padrão arquitetural. O padrão <i>Observer</i> é utilizado quando as camadas inferiores como a <i>Controller</i> necessitam se comunicar com a <i>View</i>, pois é necessário que as camadas inferiores fiquem observado o comportamento das cadamas superiores e reajam quando necessário. Um exemplo da aplicação de um <i>Observer</i> é o simples fato de quando a <i>Controller</i> fica observando mudanças que podem acotecer em uma mapa de uma página e precisa reagir as mudanças.</p>
 
-![](https://uploaddeimagens.com.br/imagens/mvc-png--2)
-![](https://uploaddeimagens.com.br/imagens/mvc-png--2)
+<p align="justify">No outro sentido indo da camada superior para a camada inferiore o padrão de projeto que é utilizado é o <i>Facade</i>, pois é através de uma fachada que é chamado o que a camada está necessitando. Um exemplo disso é que quando a <i>View</i> solicita uma lista de objetos que está armazenados na <i>Model</i> ela não precisa saber como está sendo realizado essa busca e como está retornando está lista, pois a <i>Controller<i/> realiza o papel de fachada intervindo e fazendo todo o processo necessário e a <i>View</i> não precisa entender como funciona o processamento, pois já vem tudo pronto para ser exibido.</p>
+
+
+![](https://uploaddeimagens.com.br/images/001/185/160/full/MVC.png?1511492191)
