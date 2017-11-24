@@ -27,8 +27,8 @@
 ### 2.6 Buscar Provedores
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/SSMais/images/sequence/BuscarProvedores.png)
 
-## Agendar Serviço
+### 2.7 Agendar Serviço
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/SSMais/images/sequence/AgendarServico.png)
 
-## Referências
+## 3. Referências
 > <p align="justify"> Microsoft. Diagramas de sequência UML: referência. Disponível em:< https://msdn.microsoft.com/pt-br/library/dd409377.aspx > Acesso em: 23 de Novembro de 2017 </p>
