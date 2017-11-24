@@ -13,7 +13,7 @@ Descrição das camadas de dados do MVT:
 * **View** - É a camada encarregada de interpretar entradas vindas de outros sistemas ou da interface do próprio sistema, ou seja, é uma ponte entre a model e o template. Nesta camada é implementado a lógica de comunicação da aplicação com a model além de direcionar as informações que serão apresentadas para o template correto.
 
 * **Template** - Camada incumbida de ser a interface do sistema sendo responsável por toda a comunicação entre usuário e aplicação. Na maioria dos casos todas as tecnologias usadas nesta camada do sistema são voltadas a iteração com o usuário procurando gerar uma interface agradável. 
- 
-- Observação:
+
+
 
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/SSMais/images/DiagramaDePacote.png)
