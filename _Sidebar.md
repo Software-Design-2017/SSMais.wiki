@@ -2,6 +2,8 @@
 
 ## **:paperclip: Projeto**
  * [:page_facing_up: Plano de Gerenciamento do Projeto][Plano de Gerenciamento do Projeto]
+ * [:page_facing_up: Engenharia de Requisitos][Engenharia de Requisitos]
+
 
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
@@ -26,6 +28,7 @@
 ---
 
 [Plano de Gerenciamento do Projeto]:https://github.com/Software-Design-2017/SSMais/wiki/Plano-de-Gerenciamento-do-Projeto
+[Engenharia de Requisitos]:https://github.com/Software-Design-2017/SSMais/wiki/Engenharia-de-Requisitos
 
 [Documento de Visão Framework]:https://github.com/Software-Design-2017/SSMais/wiki/Documento-de-Vis%C3%A3o-Framework
 
