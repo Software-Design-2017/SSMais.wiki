@@ -36,7 +36,7 @@
 
   ### **1.2. Escopo**
 
-<p align = "justify">O framework possibilitará ao usuário usufruir do gerenciamento e agendamento de serviços implementado, permitindo que o mesmo, somente, o utilize e o adapte da melhor forma ao produto que está desenvolvendo.
+<p align = "justify">O framework possibilitará ao usuário usufruir do gerenciamento e agendamento de serviços implementado, permitindo ele, somente, o utilize e o adapte da melhor forma ao produto que está desenvolvendo.
 
   ### **1.3. Visão Geral do Documento**
 
@@ -67,7 +67,7 @@
 | **o framework** | de gerenciamento e agendamento |
 | **que** | possibilita ao desenvolvedor inserir na aplicação o gerenciamento e agendamento de forma simplificada |
 | **diferente de** | outros frameworks que não possibilitam essas ações |
-| **nosso produto** | possibilita a qualquer desenvolvedor de aplicações utilizando o framework django, possa realizar o gerenciamento e agendamento de serviços ou de outras coisas em sua aplicação de forma simples, evitando a necessidade de retrabalho. |
+| **nosso produto** | possibilita a qualquer desenvolvedor de aplicações utilizando o framework Django, possa realizar o gerenciamento e agendamento de serviços ou de outras coisas em sua aplicação de forma simples, evitando a necessidade de retrabalho. |
 
 # **3. Descrição do Usuário**
 
@@ -82,7 +82,7 @@
 
 | **Necessidade** | **Problema** | **Solução Proposta** | **Solução Atual** |
 | --- | --- | --- | --- |
-| O desenvolvedor tem a necessidade de usufruir funcionalidades de agendamento e gerenciamento, que já foram realizadas, anteriormente, afim de evitar o retrabalho e desperdício de tempo. | O retrabalho no desenvolvimento de funcionalidades comuns a várias aplicações. |  Um _framework_ de gerenciamento e agendamento que possibilite ao desenvolvedor inseri-lo à sua aplicação de forma rápida e simples. | Sempre que o  desenvolvedor necessite criar uma aplicação que envolva a gerência e agendamento de serviços, ele  deve desenvolver essas funcionalidades. |
+| O desenvolvedor tem a necessidade de usufruir funcionalidades de agendamento e gerenciamento, que já foram realizadas, anteriormente, a fim de evitar o retrabalho e desperdício de tempo. | O retrabalho no desenvolvimento de funcionalidades comuns a várias aplicações. |  Um _framework_ de gerenciamento e agendamento que possibilite ao desenvolvedor inseri-lo à sua aplicação de forma rápida e simples. | Sempre que o  desenvolvedor necessite criar uma aplicação que envolva a gerência e agendamento de serviços, ele  deve desenvolver essas funcionalidades. |
 
   ### **3.3. Ambiente do usuário**
 
@@ -113,7 +113,7 @@
 
   ### **5.2. Recursos do produto**
 
-* <p align = "justify"> <b>Filtrar pesquisa: </b> Este recurso possibilita que a aplicação cliente estenda do <i>framework</i> o recurso de pesquisa e possa adicionar uma base, onde todas as pesquisas serão feitas com  o suporte desta. </p>
-* <p align = "justify"> <b>Gerenciamento de serviços: </b>  Para que a pesquisa e o agendamento sejam feitos é necessário a criação de serviços que possam ser agendados ou buscados é necessário uma base para isso. Dessa forma com o suporte de criação de uma base para a criação de serviços será provida.</p>
+* <p align = "justify"> <b>Filtrar pesquisa: </b> Este recurso possibilita que a aplicação cliente estenda do <i>framework</i> o recurso de pesquisa e possa adicionar uma base, onde todas as pesquisas serão feitas com  o suporte nela. </p>
+* <p align = "justify"> <b>Gerenciamento de serviços: </b>  Para que a pesquisa e o agendamento sejam feitos, é necessário a criação de serviços que possam ser agendados ou buscados, e para isso é necessário uma base. Dessa forma, o suporte de criação de uma base para a criação de serviços será provida.</p>
 * <p align = "justify"> <b>Gerenciar agendamento: </b>Possibilita que o sistema cliente possa usufruir do recurso de agendamento conforme desejar, tendo como base a implementação de agendamento por horário livre do serviço ou de um recurso. </p>
 * <p align = "justify"> <b>Gerenciar recursos: </b> Permite ao sistema que utiliza o framework o gerenciamento de horários dos recursos responsáveis por serviços específicos, podendo ser recursos materiais ou humanos.</p>
