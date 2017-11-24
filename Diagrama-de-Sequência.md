@@ -32,3 +32,4 @@
 
 ## 3. Referências
 > <p align="justify"> Microsoft. Diagramas de sequência UML: referência. Disponível em:< https://msdn.microsoft.com/pt-br/library/dd409377.aspx > Acesso em: 23 de Novembro de 2017 </p>
+> <p align="justify"> Lucid Software Inc. Tutorial de diagrama de sequência. Disponível em:< https://www.lucidchart.com/pages/pt/diagrama-de-sequ%C3%AAncia > Acesso em: 23 de Novembro de 2017 </p>
