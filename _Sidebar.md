@@ -23,7 +23,7 @@
   * [:pencil2: Planejamento](https://)
   * [:pushpin: Resultados](https://)
 
-#### **:white_check_mark: Iteração 2** 
+#### **:top: Iteração 2** 
   * [:pencil2: Planejamento](https://)
   * [:pushpin: Resultados](https://)
 ---
