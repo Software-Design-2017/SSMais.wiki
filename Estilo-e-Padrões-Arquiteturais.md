@@ -3,9 +3,16 @@
 | 23/11/2017 | 1.0 | Criação da Estrutura | Ronyell Henrique |
 | 23/11/2017 | 1.1 | Adição da introdução | Marcelo Augusto |
 | 23/11/2017 | 1.1 | Adição do Estilo Arquitetural | Marcelo Augusto |
-
+| 23/11/2017 | 1.2 | Adição do Padrão Arquitetural | Thiago Nogueira |
 
 # Introdução
+
+
+<p align="justify">Uma arquitetura de software, ou somente uma visão de arquitetura, pode se orientar por um estilo arquitetural.</p>
+
+<p align="justify">Trata-se de um conjunto de “padrões” , os quais procuram impor um determinado grau de uniformidade à arquitetura.</p>
+
+<p align="justify">Um estilo arquitetural são como templates para a arquitetura concreta.</p>
 
 <p align="justify">Em geral, sistemas seguem algum tipo de estilo, ou padrão, de organização estrutural. Esses estilos podem ser diferidos nos tipos de componentes utilizados, ou na maneira como esses componentes interagem entre si.</p>
 
@@ -27,6 +34,7 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 <p align="justify">São exemplos de padrões arquiteturais:</p>
 
 * MVC
+* Broker
 
 <p align="justify">O <i>framework</i> será desenvolvido com o auxilio do estilo arquitetural N-camadas, através do padrão arquitetural MVC.</p>
 
@@ -36,8 +44,25 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 
 # Estilo Arquitetural
 
-<p align="justify">O <i>framework</i> será desenvolvido com o auxilio do estilo arquitetural N-camadas, através do padrão arquitetural MVC.</p>
+<p align="justify">O estilo N-Camadas é utilizado para projetas interfaces de subsistemas, organizadas em um conjunto de camadas onde cada uma dessas camadas fornecem um conjunto de serviços.</p>
+
+<p align="justify">Esse estilo apoia o desenvolvimento de sistemas incrementais em diferentes camadas, onde quando uma camada é alterada apenas a camada adjacente sofre impacto. Com isso é conseguido criar um sistema dividindo as complexidades em níveis (camadas), mais tratáveis e com preocupaçẽos específicas.</p>
+
+<p align="justify">O <i>framework</i> será desenvolvido com o auxilio do estilo arquitetural N-camadas, através de uma adaptação do padrão arquitetural MVC.</p>
+
+<p align="justify">Muito comumente ao se utilizar estilos arquiteturais é necessário a utilização de padrões de projetos GOF (Gang of Four). No N-Camadas, é comum se utilizar dois padrões GOFs, o <i>Observer</i> e o <i>Facade</i>.</p>
 
 # Padrão Arquitetural
 
-<p align="justify"></p>
+<p align="justify">O padrão que melhor se encaixa no contexto deste projeto é o padrão arquitetural MVC, pois por se tratar de uma aplicação web é bem difundida a ideia que o que mais se adequa a aplicações web é o MVC. Como um dos autores cita a evolução dos computadores, e também da web e de sistemas dinâmicos, foi necessário o deselvolvimento de alguns padrões arquiteturais e uma delas foi o MVC. O padrão arquitetural MVC se difundiu muito com o surgimento e crescimento da internet.</p>
+
+
+<p align="justify">Observando a essência do padrão arquitetural MVC, fica evidênciado alguns padrões de projeto que são implementados para que a arquitetura se comporte como esperado. Os principais padrões arquiteturais que se pode observar são: </p>
+
+* Observer
+* Facade
+
+<p align="justify">O padrão arquitetural MVC evidência muito a utilização destes dois padrões de projeto. Estes padrões são implementados por uma ordem entre as camadas do padrão arquitetural. O padrão <i>Observer</i> é utilizado quando as camadas inferiores como a <i>Controller</i> necessitam se comunicar com a <i>View</i>, pois é necessário que as camadas inferiores fiquem observado o comportamento das cadamas superiores e reajam quando necessário. Um exemplo da aplicação de um <i>Observer</i> é o simples fato de quando a <i>Controller</i> fica observando mudanças que acotecem em uma mapa de uma página e precisa reagir as mudanças solicitadas.</p>
+
+![](https://uploaddeimagens.com.br/imagens/mvc-png--2)
+![](https://uploaddeimagens.com.br/imagens/mvc-png--2)
