@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/SSMais/images/DiagramaDePacote.png)
