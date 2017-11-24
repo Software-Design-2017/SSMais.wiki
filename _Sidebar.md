@@ -19,7 +19,7 @@
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
 [Reutilização de Aplicação]:https://github.com/Software-Design-2017/SSMais/wiki/Reutiliza%C3%A7%C3%A3o-de-Aplica%C3%A7%C3%A3o
 
-[Estilo e Padrões Arquiteturais]:https://
+[Estilo e Padrões Arquiteturais]:https://github.com/Software-Design-2017/SSMais/wiki/Estilo-e-Padr%C3%B5es-Arquiteturais
 [Diagrama de Classes]:https://
 [Diagrama de Pacotes]:https://
 [Diagrama de Sequência]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Sequência
