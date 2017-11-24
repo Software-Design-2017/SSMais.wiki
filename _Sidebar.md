@@ -1,4 +1,4 @@
-<h1 align="center">:electric_plug: Entrega 2: Framework+</h1>
+<h1 align="center">:electric_plug: SSMais</h1>
 
 ## **:paperclip: Projeto**
  * [:page_facing_up: Plano de Gerenciamento do Projeto][Plano de Gerenciamento do Projeto]
