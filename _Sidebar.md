@@ -9,6 +9,9 @@
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
  * [:page_facing_up: Especificação][Especificação]
  * [:page_facing_up: Reutilização de Aplicações][Reutilização de Aplicações]
+ * [:page_facing_up: Manual Técnico do FrameWork](https://)
+ * [:page_facing_up: Como contribuir](https://)
+
 
 ## **:paperclip: Arquitetura**
  * [:clipboard: Estilo e Padrões Arquiteturais][Estilo e Padrões Arquiteturais]
