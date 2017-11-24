@@ -2,6 +2,7 @@
 | --- | --- | --- | --- |
 | 23/11/2017 | 1.0 | Criação da Estrutura | Ronyell Henrique |
 | 23/11/2017 | 1.1 | Adição da introdução | Marcelo Augusto |
+| 23/11/2017 | 1.1 | Adição do Estilo Arquitetural | Marcelo Augusto |
 
 
 # Introdução
@@ -35,7 +36,7 @@ De acordo com o App Arch Guide, um estilo arquitetural é:
 
 # Estilo Arquitetural
 
-<p align="justify"></p>
+<p align="justify">O <i>framework</i> será desenvolvido com o auxilio do estilo arquitetural N-camadas, através do padrão arquitetural MVC.</p>
 
 # Padrão Arquitetural
 
