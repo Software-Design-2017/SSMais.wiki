@@ -10,7 +10,11 @@
 
 <p align="justify">Um estilo arquitetural, muitas vezes chamado como padrão arquitetural, é um conjunto de princípios, padrões de alta granularidade que provê um <i>framework</i> abstrato para uma família de sistemas. Um estilo arquitetural melhora uma estrutura particionando e especificando a mesma, e também consegue tornar essa estrutura mais reutilizável provendo soluções para frequentes problemas recorrentes. Um estilo de arquitetura e/ou padrões são um conjunto de princípios que formam uma aplicação.</p>
 
-<p align="justify">Logo, ao se implementar um sistema, sempre vinham acontecendo alguns mesmos tipos de problemas, e então foram sendo desenvolvidas soluções ótimas para esses problemas surgindo assim os estilos arquiteturais.</p>
+De acordo com o App Arch Guide, um estilo arquitetural é:
+
+> Um conjunto de princípios. Você pode pensar nisso como um padrão granular que oferece um framework abstrato para uma família de sistemas. Um estilo arquitetural melhora o particionamento e promove reuso de design fornecendo soluções para problemas recorrentes.
+
+<p align="justify">Logo, ao se implementar um sistema, sempre vinham acontecendo alguns mesmos tipos de problemas, e então foram sendo desenvolvidas soluções para esses problemas surgindo assim os estilos arquiteturais.</p>
 
 <p align="justify"></p>
 
