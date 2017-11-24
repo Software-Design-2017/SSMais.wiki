@@ -48,7 +48,7 @@
 ```
 
 ### 2.2 LICENSE
-<p align="justify">A licença é a escolha do mantenedor do <i>software</i>. Mas é obrigatório para que este possa ser distribuido.</p>
+<p align="justify">A licença é a escolha do mantenedor do <i>software</i>, mas é obrigatório para que este possa ser distribuído.</p>
 
 ### 2.3 setup.py
 <p align="justify">É o arquivo que, de fato, realiza a configuração para construir e instalar a aplicação. Ele define o nome do app, a versão as dependências necessárias e algumas outras definições técnicas.</p>
