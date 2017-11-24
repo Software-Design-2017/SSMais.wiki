@@ -15,6 +15,7 @@
  * [:clipboard: Diagrama de Classes][Diagrama de Classes]
  * [:clipboard: Diagrama de Pacotes][Diagrama de Pacotes]
  * [:clipboard: Diagrama de Sequência][Diagrama de Sequência]
+ * [:clipboard: Diagrama das Ferramentas][Diagrama das Ferramentas]
 
 ## **:arrows_clockwise: Iterações**
 
