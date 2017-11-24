@@ -1,9 +1,3 @@
----
-
-### Diagrama de Pacotes
-
----
-
 O padrão arquitetural da aplicação será o MVT(Model - View - Template), tendo em vista que ela será implementada através do framework Django, que é escrito e faz uso da linguagem de programação Python. O banco de dados usado será o padrão, fornecido pelo próprio Django, o SQLite3.
 
 Descrição das camadas de dados do MVT:
