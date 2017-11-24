@@ -26,7 +26,10 @@
 #### **:top: Iteração 2** 
   * [:pencil2: Planejamento](https://)
   * [:pushpin: Resultados](https://)
----
+
+
+
+
 
 [Plano de Gerenciamento do Projeto]:https://github.com/Software-Design-2017/SSMais/wiki/Plano-de-Gerenciamento-do-Projeto
 [Engenharia de Requisitos]:https://github.com/Software-Design-2017/SSMais/wiki/Engenharia-de-Requisitos
