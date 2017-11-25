@@ -137,5 +137,24 @@ pip install --user aplicacao/dist/aplicacao-0.1.tar.gz
 pip uninstall aplicacao
 ```
 
-## 4. Referências
-> <p align="justify">Django. Tutorial avançado: Como escrever aplicações reutilizáveis. Disponível em: < https://docs.djangoproject.com/pt-br/1.11/intro/reusable-apps/ > Acesso em: 30 de outrubro de 2017</p>
+## 4. Distribuição no PyPI
+<p align="justify"> PyPI(Python Package Index) é um local de distribuição de pacotes voltado para aplicações python. Quem gerência esses pacotes é o pip.</p>
+
+<p align="justify">Dependências necessárias para enviar para o PyPI:</p>
+
+ * twine. Comando: ```pip install twine```
+
+<p align="justify">Comando para empacotar o projeto:</p>
+
+``` python3 setup.py bdist_wheel ```
+
+<p align="justify">Comando para registrar no PyPI:</p>
+
+``` twine upload dist/* ```
+
+<p align="justify">Após isso é necessário logar-se ou criar uma conta no PyPI.</p>
+
+## 5. Referências
+> <p align="justify">Django. Tutorial avançado: Como escrever aplicações reutilizáveis. Disponível em: < https://docs.djangoproject.com/pt-br/1.11/intro/reusable-apps/ > Acesso em: 30 de outubro de 2017</p>
+
+> <p align="justify">MASSENZIO,Marco. How to publish your own Python Package on PyPi < https://medium.freecodecamp.org/how-to-publish-a-pyton-package-on-pypi-a89e9522ce24 > Acesso em: 25 de novembro de 2017</p>
