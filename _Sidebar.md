@@ -24,7 +24,7 @@
 
 #### **:white_check_mark: Iteração 1** 
   * [:pencil2: Planejamento][Planejamento Iteração 1]
-  * [:pushpin: Resultados](https://)
+  * [:pushpin: Resultados][Resultado Iteração 1]
 
 #### **:top: Iteração 2** 
   * [:pencil2: Planejamento](https://)
@@ -52,3 +52,4 @@
 [Diagrama de Sequência]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Sequência
 
 [Planejamento Iteração 1]:https://github.com/Software-Design-2017/SSMais/wiki/Planejamento-Iteração-1
+[Resultado Iteração 1]:https://github.com/Software-Design-2017/SSMais/wiki/Resultado-Iteração-1
