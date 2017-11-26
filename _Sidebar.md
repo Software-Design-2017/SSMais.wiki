@@ -23,7 +23,7 @@
 ## **:arrows_clockwise: Iterações**
 
 #### **:white_check_mark: Iteração 1** 
-  * [:pencil2: Planejamento](https://)
+  * [:pencil2: Planejamento][Planejamento Iteração 1]
   * [:pushpin: Resultados](https://)
 
 #### **:top: Iteração 2** 
@@ -50,3 +50,5 @@
 [Diagrama de Classes]:https://
 [Diagrama de Pacotes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Pacotes
 [Diagrama de Sequência]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Sequência
+
+[Planejamento Iteração 1]:https://github.com/Software-Design-2017/SSMais/wiki/Planejamento-Iteração-1
