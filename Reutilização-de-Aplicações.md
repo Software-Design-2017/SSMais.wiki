@@ -146,7 +146,7 @@ pip uninstall aplicacao
 
 <p align="justify">Comando para empacotar o projeto:</p>
 
-``` python3 setup.py bdist_wheel ```
+``` python3 setup.py sdist ```
 
 <p align="justify">Comando para registrar no PyPI:</p>
 
