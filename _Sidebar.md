@@ -18,7 +18,7 @@
  * [:clipboard: Diagrama de Classes][Diagrama de Classes]
  * [:clipboard: Diagrama de Pacotes][Diagrama de Pacotes]
  * [:clipboard: Diagrama de Sequência][Diagrama de Sequência]
- * [:clipboard: Diagrama das Ferramentas][Diagrama das Ferramentas]
+ * [:clipboard: Detalhamento das Ferramentas][Detalhamento das Ferramentas]
 
 ## **:arrows_clockwise: Iterações**
 
@@ -44,7 +44,7 @@
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
 [Reutilização de Aplicações]:https://github.com/Software-Design-2017/SSMais/wiki/Reutiliza%C3%A7%C3%A3o-de-Aplica%C3%A7%C3%B5es
 
-[Diagrama das Ferramentas]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-das-Ferramentas
+[Detalhamento das Ferramentas]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-das-Ferramentas
 
 [Estilo e Padrões Arquiteturais]:https://github.com/Software-Design-2017/SSMais/wiki/Estilo-e-Padr%C3%B5es-Arquiteturais
 [Diagrama de Classes]:https://
