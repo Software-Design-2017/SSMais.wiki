@@ -4,9 +4,7 @@ O objetivo principal deste aplicativo é permitir a reutilização de recursos q
 
 # Como utilizar
 
-1. Instalando a aplicação: 
-
-``` pip install ssmais ```
+1. Instalando a aplicação:  ``` pip install ssmais ```
 
 2. Adicionando "ssmais" para o seu INSTALLED_APPS configurando-se assim::
 
