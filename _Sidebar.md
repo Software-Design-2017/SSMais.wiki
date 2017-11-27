@@ -9,7 +9,7 @@
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
  * [:page_facing_up: Especificação][Especificação]
  * [:page_facing_up: Reutilização de Aplicações][Reutilização de Aplicações]
- * [:page_facing_up: Manual Técnico do FrameWork](https://)
+ * [:page_facing_up: Manual Técnico do FrameWork](https://github.com/Software-Design-2017/SSMais/wiki/Manual-Técnico-do-FrameWork)
  * [:page_facing_up: Como contribuir](https://)
 
 
@@ -47,7 +47,6 @@
 [Detalhamento das Ferramentas]:https://github.com/Software-Design-2017/SSMais/wiki/Detalhamento-das-Ferramentas
 
 [Estilo e Padrões Arquiteturais]:https://github.com/Software-Design-2017/SSMais/wiki/Estilo-e-Padr%C3%B5es-Arquiteturais
-[Diagrama de Classes]:https://
 [Diagrama de Pacotes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Pacotes
 [Diagrama de Sequência]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Sequência
 
