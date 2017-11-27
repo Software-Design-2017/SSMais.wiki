@@ -15,6 +15,8 @@
 <p align = "justify">O presente documento tem o objetivo de mostrar os passos necessários para contribuir com o projeto SSMais, por meio da inserção de novas funcionalidades ou ajuste de funcionalidades já existentes no projeto.
 
 ## 2. Código de Conduta
-<p align = "justify">O presente documento tem o objetivo de mostrar os passos necessários para contribuir com o projeto SSMais, por meio da inserção de novas funcionalidades ou ajuste de funcionalidades já existentes no projeto.
+
+<p align = "justify">O código de conduta para membros que desejam contribuir para este projeto pode ser visto em 
+ <a href="https://github.com/Software-Design-2017/SSMais/blob/master/CODE_OF_CONDUCT.md">código de conduta</a> ou no documento CODE OF CONDUCT presente no repositório da implementação do projeto
 
 ## 2. Código de Conduta
