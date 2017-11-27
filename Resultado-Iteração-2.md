@@ -20,4 +20,4 @@ Quadro de conhecimento ao final da Iteração 2.
 
 <p align = "justify">As demais funcionalidades foram implementadas com sucesso, de modo que a divisão da equipe garantiu, de certa forma, o desenvolvimento de algumas partes do framework, ao passo que este foi devidamente documentado. </p>
 
-<p align = "justify">As issues iterativas herdadas da iteração 1, que não foram concluídas se deveram ao fato de que são relacionadas a criação de artefatos iterativos, dos quais devem ser alimentados com base nas modificações feitas no framework. Assim, não foram concluídas nesta iteração, de modo que ficaram para ser finalizados nas próximas iterações caso existam para finalizar o projeto. </p>
+<p align = "justify">As issues iterativas herdadas da iteração 1, exceto a Criar Repositório Cliente, que não foram concluídas se deveram ao fato de que são relacionadas a criação de artefatos iterativos, dos quais devem ser alimentados com base nas modificações feitas no framework. Assim, não foram concluídas nesta iteração, de modo que ficaram para ser finalizados nas próximas iterações caso existam para finalizar o projeto. </p>
