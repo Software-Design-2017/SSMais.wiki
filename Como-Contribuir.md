@@ -12,4 +12,9 @@
 ---
 
 ## 1. Introdução
-<p align = "justify">O presente documento tem o objetivo de mostrar como será feito o processo de gerenciamento do projeto, assim como o seu ciclo de vida, suas baselines e o monitoramento e controle do projeto para manter a equipe de desenvolvimento alinhada quanto ao gerenciamento do projeto.
+<p align = "justify">O presente documento tem o objetivo de mostrar os passos necessários para contribuir com o projeto SSMais, por meio da inserção de novas funcionalidades ou ajuste de funcionalidades já existentes no projeto.
+
+## 2. Código de Conduta
+<p align = "justify">O presente documento tem o objetivo de mostrar os passos necessários para contribuir com o projeto SSMais, por meio da inserção de novas funcionalidades ou ajuste de funcionalidades já existentes no projeto.
+
+## 2. Código de Conduta
