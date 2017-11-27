@@ -21,7 +21,7 @@ O objetivo principal deste aplicativo é permitir a reutilização de recursos q
 4. Inicie o servidor de desenvolvimento e entre em http://127.0.0.1:8000/admin/
    para ciar o ssmais (você precisa ter o admin ativado).
 
-# Utilizando Classes
+# Importando classes ao código cliente
 <p align="justify">É possível utilizar grande parte das classes sem a necessidade de estendê-las, no entanto em alguns casos é necessário que isso seja realizado. Grande parte das classes já estão implementadas de forma a facilitar o desenvolvimento, portanto, não é necessário estendê-las.</p> 
 
 * Para importar *models* utilize o seguinte trecho de código:
