@@ -32,7 +32,7 @@
 
 ## 3. Atividades da Iteração
 
-### 3.1. Atividades Planejada
+### 3.1. Atividades Planejadas
 ---
 
 <p align = "justify"><a href="https://github.com/software-design-2017/ssmais/issues/11"><b>Criação do módulo de Serviço</b></a></p>
