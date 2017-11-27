@@ -44,7 +44,7 @@
 [Diagrama de Classes]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-de-Classes
 [Reutilização de Aplicações]:https://github.com/Software-Design-2017/SSMais/wiki/Reutiliza%C3%A7%C3%A3o-de-Aplica%C3%A7%C3%B5es
 
-[Detalhamento das Ferramentas]:https://github.com/Software-Design-2017/SSMais/wiki/Diagrama-das-Ferramentas
+[Detalhamento das Ferramentas]:https://github.com/Software-Design-2017/SSMais/wiki/Detalhamento-das-Ferramentas
 
 [Estilo e Padrões Arquiteturais]:https://github.com/Software-Design-2017/SSMais/wiki/Estilo-e-Padr%C3%B5es-Arquiteturais
 [Diagrama de Classes]:https://
