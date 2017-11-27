@@ -26,10 +26,9 @@
   * [:pencil2: Planejamento][Planejamento Iteração 1]
   * [:pushpin: Resultados][Resultado Iteração 1]
 
-#### **:top: Iteração 2** 
-  * [:pencil2: Planejamento](https://)
-  * [:pushpin: Resultados](https://)
-
+#### **:white_check_mark: Iteração 2** 
+  * [:pencil2: Planejamento][Planejamento Iteração 2]
+  * [:pushpin: Resultados][Resultado Iteração 2]
 
 
 
@@ -52,3 +51,6 @@
 
 [Planejamento Iteração 1]:https://github.com/Software-Design-2017/SSMais/wiki/Planejamento-Iteração-1
 [Resultado Iteração 1]:https://github.com/Software-Design-2017/SSMais/wiki/Resultado-Iteração-1
+
+[Planejamento Iteração 2]:https://github.com/Software-Design-2017/SSMais/wiki/Planejamento-Iteração-2
+[Resultado Iteração 2]:https://github.com/Software-Design-2017/SSMais/wiki/Resultado-Iteração-2
