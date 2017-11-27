@@ -106,4 +106,6 @@ Após isso seu terminal irá aparecer sem o nome do ambiente em parênteses ante
 
 ``~$``
 
-OBS: Instale os "requirements" do projeto utilizando o comando:
+OBS: Instale os "requirements" do projeto utilizando o comando (O nome do arquivo de requirements normalmente é "requirements"):
+
+``pip install -r <NOME DO ARQUIVO DE REQUIREMENTS>``
