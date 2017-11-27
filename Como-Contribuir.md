@@ -7,7 +7,9 @@
 
 [1. Introdução](#1-introdução)
 
-[2. Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
+[2. Código de Conduta](#2-código-de-conduta)
+
+[3. Contribuição](#3-contribuição)
 
 ---
 
@@ -19,4 +21,6 @@
 <p align = "justify">O código de conduta para membros que desejam contribuir para este projeto pode ser visto em 
  <a href="https://github.com/Software-Design-2017/SSMais/blob/master/CODE_OF_CONDUCT.md">código de conduta</a> ou no documento CODE OF CONDUCT presente no repositório da implementação do projeto
 
-## 2. Código de Conduta
+## 3. Contribuição
+
+<p align = "justify"> Para mais informações de como contribuir com este projeto, acesse: <a href="https://github.com/Software-Design-2017/SSMais/blob/master/CONTRIBUTING.md"> CONTRIBUTING.md .</a>  </p>
