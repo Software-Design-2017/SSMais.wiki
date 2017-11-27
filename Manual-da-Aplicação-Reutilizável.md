@@ -2,7 +2,7 @@
 O SSMais é um aplicativo do Django que visa realizar o gerenciamento de reservas de um serviço na Web.
 O objetivo principal deste aplicativo é permitir a reutilização de recursos que geralmente são usados no software de agendamento, como o próprio agendamento, pesquisa e registro de serviços.
 
-# Como utilizar:
+# Como utilizar
 
 1. Instalando a aplicação: 
 
