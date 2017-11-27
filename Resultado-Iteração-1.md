@@ -8,11 +8,11 @@
 
 Quadro de conhecimento Inicial
 
-[[Imagens/quadro_inicial.png]]
+[[images/quadro_inicial.png]]
 
 Quadro de conhecimento ao final da Iteração 1.
 
-[[Imagens/quadro_iteração1.png]]
+[[imagens/quadro_iteracao1.png]]
 
 ## 2. Análise do _Scrum Master_
 
