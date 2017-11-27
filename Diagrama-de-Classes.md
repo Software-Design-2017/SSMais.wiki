@@ -2,12 +2,20 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 29/10/2017 | 1.0 | Versão inicial do diagrama de classes | Ronyell Henrique |
-| 29/10/2017 | 2.0 | Versão proposta do diagrama de classes | Allan Nobre |
-| 29/10/2017 | 3.0 | Padrões de Projeto | Ronyell Henrique |
+| 23/10/2017 | 1.0 | Versão inicial do diagrama de classes | Ronyell Henrique |
+| 23/10/2017 | 2.0 | Versão proposta do diagrama de classes | Allan Nobre |
+| 23/10/2017 | 3.0 | Padrões de Projeto | Ronyell Henrique |
+| 27/10/2017 | 4.0 | Segunda versão do Diagrama de Classes | João Paulo e Ronyell Henrique |
 
 ## Diagrama de Classes 
+
+### Versão 1 do Diagrama de Classes
+
 ![](https://i.imgur.com/jessYgd.jpg)
+
+### Versão 2 do Diagrama de Classes
+
+[[images/class_diagram_v2.png]]
 
 ## Padrões de Projeto
 
