@@ -36,3 +36,6 @@ from ssmais.search_scheduling.views import Class
 ```
 from ssmais.search_scheduling.forms import Class
 ``` 
+
+# PyPI
+A versão mais estável do pacote se encontra em : [https://pypi.python.org/pypi/ssmais](https://pypi.python.org/pypi/ssmais)
